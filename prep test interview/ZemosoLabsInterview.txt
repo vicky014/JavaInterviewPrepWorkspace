@@ -1,0 +1,37 @@
+list of hashmap in hashmap we have student course and sudent name is key and course as value
+
+some student have sae course 
+
+ramesh c1
+Suresh c1
+vik   c2
+suraj c2
+
+Map<String,String> student = new HashMap<>();
+
+student.put("Ram","c1");
+student.put("Vik","c1");
+student.put("Suraj","c2");
+student.put("Rocky","c2");
+
+student.EntrySet().stream().filter(x -> x.getValue().equalsIgnoreCase("C1"))
+  .map(x -> x.getKey()).toList();
+
+.....................................................
+  
+ find the closest element in the given integer array to the given target element
+ 
+ 5,2,9,15,12,20
+  
+  int taregt = 10;
+  
+(5,-5),(9,-1)
+  
+  numList.stream().map(x -> (Function.identity(),target-x))
+  
+  
+  ..........................................
+  
+  logical approach , hands on on streams, spring boot how the thing s work internally hashset, dispatcher servlet, 
+
+  	

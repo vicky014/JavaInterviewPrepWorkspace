@@ -1,0 +1,66 @@
+List<String> names = Arrays.asList("John", "Alice", "Andrew", "Bob");
+condition : find names starting with A
+	covert names int Uppercase
+	find the firstName if that exist
+
+names.stream().filter(x -> x.startsWith("A")).map(x -> x.toUpperCase())
+		.findFirst().orElse() --> return type of this is Optional --> why learn it
+
+
+List<Employee> list = new ArrayList(); list.add(new Employee(1,"Aman",100); list.add(new Employee(2,"Suresh",200); list.add(new Employee(3,"Mahesh",300); list.add(new Employee(4,"Priya",400);
+
+Given a list of employees, sort by salary descending
+
+list.stream().sorted(Comparator.comparing(Employee::getSalary)).reversed().collect(Collectors.toList());
+
+
+Enity : 
+
+@Entity
+Class Student {
+	int id;
+	String name;
+}
+
+@controller
+@Cor
+@RequestMapping("/student")
+class StudentController{
+	
+	 
+	@POSTMAPPING("/list/{file})
+	public List<Student> getStudentbyID(@requestBody FileStream file){
+		
+		return studentService.getAllStudents();
+	}
+
+}
+
+what does Solid principles come under design patterns or what?
+SIngelton and Circuitbreaker are 2 things as design pattens for restService
+what are the design patterns for spring and restservices
+do all questions on microservices, restwebservices
+how does dependency injection work
+different types of dependency injection
+spring boot and spring mvc learn more
+
+interview level code snippet for Microservices rest template
+
+if i have to send a file in postmapping how will i do it
+
+jpa repository vs crudrepository --> pagination and sorting
+worked on pagination
+
+how to change in sql from backend ==> like sorting and all in database
+
+microservice communication -> synchronous , asynchronous 
+
+learn more on Webflux and restTemplate
+
+2 way handshaking tyeps of handshaking
+ways to use microservices -> 
+why we use Autowired
+
+scope in microservices (circuitbreaker etc.) //design patterns
+
+

@@ -1,0 +1,59 @@
+
+
+List<Employee> empList = ...;
+
+List<Employee>sortedEmpList = empList.stream().sorted(Comparator.comparing(Employee::getSalary).reversed()).toList();
+
+List<Integer> numList = Arrays.asList(1,3,2,4,2,5,3);
+
+Map<Integer,Long> freq = numList.stream().collect(Collectors.groupingBy(Function.identity,Collectos.counting()));
+
+freq.entrySet().stream().filter(x -> x.getvalue()>1).peek(System.out::println);
+
+1,"Vikram"
+2,"Shilpa"
+6,"ram"
+
+index=hashCode(1)& (n-1); //2
+
+
+2=== > [Vikram]->[ram]
+
+
+
+EMAIL PROJECT
+
+UserService (uid)
+NotificationService
+EmailService -> endpoint
+circuitBreaker
+
+KAFKA (topics)
+DRAFTS cache -> 
+OUTBOX-> batchJob(30min)
+SENT -> SQS if ack received -> sent 
+INBOX cache ->
+
+gmail.com/vik ->
+
+gmail.com/shilpa ->
+config-server->
+zipkin/sleuth->
+splunkcloud ->
+ 
+
+txn1 -> D_T -> T_R
+txn1F ->S_A -> payment
+
+
+S3->storing docs or images 8754182186 or videos or zip -> getlinks
+EC2-> loadbalncer-> ratelimiter
+
+SNS->notification
+SQS-> communicate
+
+multithreading
+
+
+
+

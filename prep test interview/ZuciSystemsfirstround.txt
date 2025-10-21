@@ -1,0 +1,82 @@
+
+
+@RestController
+@REquestMappig("/Employee")
+public class EmployeeCOntroller {
+
+
+	@Autowired
+	EmpService empService;
+
+
+	@GetMapping("/findAll")
+	public List<Employee> getAllEmployess(@PathVariable String id){
+
+	
+		try{
+			return empService.findById(string id);
+		}
+	catch(PaymentTimeoutExceptipn e) {
+
+		syso ("decline timeout");
+	}
+
+	@GetMapping("/findById/{id}")
+	public List<Employee> getAllEmployess(@PathVariable String id){
+
+	
+		try{
+			return empService.findById(string id);
+		}
+	catch(PaymentTimeoutExceptipn e) {
+
+		syso ("decline timeout");
+	}
+
+
+}
+
+
+
+list of names want a metod which take the character from user
+List<String> names = Arrays.asList("John", "Alex", "Zara");  j
+if 2 names are present return in a sorted order 
+if name is not available give a  message saying name is not available.
+
+	char c = 'J';
+	List<String> res = names.stream().filter(x -> c.substring(x) == true).map(String::toUppercase).sorted().collect(Collectors.toList(()).orElse(Arrays.asList("name s not Presnet"));
+
+
+String qu= "Data present with value data";
+WAP get the each character and occurrence in the given string
+
+	
+	Map<Character,Long> freq = qu.chars()
+				.mapToObj(c -> (char) c)
+				.filter(Character::isLetter)
+				.collect(collectors.groupingBy(Function.identity,collectors.counting()));
+
+<add-home></add-home>
+
+	<add-subhome>
+
+
+subHome.ts {
+	
+	@Output
+	int age;
+
+
+
+	ngOnChnages(){
+		emit
+	}
+
+}
+
+generics
+explore more
+
+
+
+

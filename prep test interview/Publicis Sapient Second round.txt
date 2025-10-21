@@ -1,0 +1,50 @@
+what is immutable and mutable
+how to create a immutable class
+why do we need hashmap or concurrent hashmap when we have hashtable
+what is hashtable
+what is indexing in SQL
+and difference between where and having clause in sql
+difference between @controller and @restcontroller
+difference between @compoenent, @Service, @repository, @Restcontroller
+Java architecture
+difference between Completable future and future
+difference between synchronized block and sybchronized method
+what is the use of synchronized and Async and when and where to use it
+what is indexing in SQl
+what is vaccumm and full vaccumm 
+what is sharding on SQL
+difference between 
+how does a jprofiler work
+how to configure centralized loggin in java
+how to use API gateway
+how to integrate splunk logging
+ACID what is ti and where to use and why
+different type of bean Scopes and when and where to use
+
+
+wap where input is a int array of integers and find the average of it in double
+given a integer array and find the second highest in it
+given a prefix find the string starting with prefix
+how to convert an array of integers into a array of stream
+
+Spring cloud
+spring security 
+learn more on design patterns and there usecases and how to use them with real life examples
+what is overriding and overloading
+unchecked and checked exception learn more depth in it
+performance tuning for microservices
+design patterns learn on them and more on factory, builder, Stratergy ,Observer pattern and flyweight pattern
+azure fundamentals how to configure them in a project
+what is the difference between arraylist and linkedlist and when and where you will use . given a list of users and you need to fetch those data what you will use in this case.
+
+learn on different joins and how to write a query for that
+what is primary key, foreign key and unique key and how to configure and what to use when
+what is GC logs and how ton configure and various ways to configure
+what is actuator and how to process teh data it gives and how to implement it
+-----------------------------------
+Stateless and statefull apis
+cache and type of cache and with real exmaples
+how will I decide which api to call is there something like roles we use for spring security for services try to frame a question for this related to multiple services
+
+
+ 

@@ -1,0 +1,19 @@
+executor class
+BLOCKING QUEUE
+imdempotent
+why should I use abstract if I have interface
+what is 201 response
+what is 303 response
+why fdefault mthods and provate methods in interface
+why @bean
+commandlinerunner
+predicate, consumer etc.
+checked and unchecked exceptions
+put and patch
+difference in hashmap and linked hashmap
+time complexity of all collections
+why injectables
+how will I setup backend to frontend in angular
+why use @component, @service, @repository -> can I use @component for all and why cant I use separately
+
+

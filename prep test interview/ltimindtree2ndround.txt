@@ -1,0 +1,31 @@
+Promise in Angular
+executor class
+BLOCKING QUEUE
+imdempotent
+why should I use abstract if I have interface ->
+what is 201 response
+what is 303 response
+why default mthods and private methods in interface -->
+why @bean
+commandlinerunner
+predicate, consumer etc. --> 
+checked and unchecked exceptions -->
+put and patch  -->
+difference in hashmap and linked hashmap -->
+time complexity of all collections
+why injectables
+how will I setup backend to frontend in angular
+why use @component, @service, @repository -> can I use @component for all and why cant I use separately -->
+observables
+how to create a single web page and what is it
+what to know about how to increase performace in angular and java 
+internal working of hashmap
+why we us subscribe
+how to pass variables from rest call to backend
+what are queryparam and PathParam and request body -->
+how to decide whether to use catch or throws -->
+function of functional interface -->
+
+thread types of locking
+
+

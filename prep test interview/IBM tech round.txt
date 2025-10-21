@@ -1,0 +1,15 @@
+java - > 100%
+spring cloud and microsrvice -> 16.25/40
+Angular 20/30
+design pattern and devops -10/25
+core java 5/10
+html 5/15
+hibernate nosql -> 3.3/10
+core java 10 -> 10/10
+java 8 -> 5/35
+java 8 m10 -> 10/10
+java 8 m5 ->
+java nutrition chain -> 50/50
+python -> 20/20
+
+fullstack developer angular cloud aws 

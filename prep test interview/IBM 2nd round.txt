@@ -1,0 +1,28 @@
+
+
+Threads
+how other thread knows which thread is busy
+is two way binding good or bad
+want to create a list of string in reverse order while adding only and dont want to use .sort or .reversed which datastructure is used.
+if i want a record to be generated and i want it to be thread safe and want to add and remove elements while iteration what to use
+if one microservice is dependent on another and one service stops then how will i handle it --> hint circuit breaker
+difference in interface and abstract class and when and where to use
+other than annotation what else is use for spring boot
+why do we need docker 
+how to write the custom exception purpose
+changing jetty server in spring
+why spring boot over spring
+docker
+contenarization what why and how
+microservices challenges
+why and when to use microservices
+cloud do cloud certification
+in payment project where to use method overloading and where to usemethod overriding
+
+
+
+microservices
+apache kafka 
+mongodb
+core java
+

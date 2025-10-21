@@ -1,0 +1,67 @@
+
+@Entity
+@Builder
+@setter
+@getter
+@noargsconstructor
+@allargsconstructor
+@tostring
+class CricketLiveScore() {
+
+@Id
+int id;
+
+@Column
+String timestamp;
+
+@Column
+String score;
+
+
+}
+
+
+@Repository
+public class Cricketepository implements JPARepository<Cricket>(){
+
+
+}
+
+
+public interface CricketScoreService{
+
+	public int getLiveScore();
+}
+
+@Service
+public class CricketScoreServiceImpl implements CricketScoreService {
+
+	@Autowired
+Cricketepository cricketepository;
+
+	@Override
+	public int getLiveScore(){
+		
+		return cricketepository.getLiveScore();
+		
+	}
+
+}
+
+@RestController
+@CorssOrigins("*")
+@Requestmapping("/cricket/live/")
+public class CricketScoreCnotroller{
+	
+	@Autowired 
+CricketScoreServiceImpl cricketScoreServiceImpl;
+
+	@GetMapping("/getLiveScore")
+	public int getLiveScore(){
+		return cricketScoreServiceImpl.getLiveScore();
+
+	}
+
+}
+
+

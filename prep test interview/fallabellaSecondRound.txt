@@ -1,0 +1,13 @@
+given any input string find first non repeatable character in a string.
+
+String input = "Java Spring Boot";
+
+Map<Character,Long> freq = input.chars()
+			.mapToObj(c ->(char) c)
+			.filter(Character::isLetter)
+			.collect(Collectors.groupingBy(Function.identity(),LinkedHashMap::new,Collectors.counting()));
+
+freq.entrySet().stream().filter(x ->x.getValue()==1).findFirst().orElse('');
+
+
+

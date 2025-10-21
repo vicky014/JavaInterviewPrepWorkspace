@@ -1,0 +1,77 @@
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+// 		System.out.println("Hello World");
+		
+		int[] arr = {0,1,0,7,2,0,5,0};
+// output = 0,0,0,0,1,7,2,5
+
+    int res[]= new int[arr.length];
+    int index=0;
+    for(int i=0;i<arr.length;i++){
+        
+        if(arr[i]!=0){
+           res[index]=arr[i];
+           index++;
+        }
+        
+    }
+    int res2[]= new int[arr.length];
+    int index2=0;
+    
+    while(index2<arr.length-index){
+        res2[index2]=0;
+        index2++;
+    }
+    
+    int index3=0;
+    while(index3<index){
+        res2[index2] = res[index3];
+        index2++;
+        index3++;
+    }
+    
+    for(int i : res2){
+        System.out.println(i);
+    }
+    
+	}
+}
+
+
+/******************************************************************************
+
+                            Online Java Compiler.
+                Code, Compile, Run and Debug java program online.
+Write your code in this editor and press "Run" button to execute it.
+
+*******************************************************************************/
+import java.util.*;
+import java.util.stream.*;
+import java.util.function.*;
+public class Main
+{
+	public static void main(String[] args) {
+// 		System.out.println("Hello World");
+		
+	String str = "characters";
+    // output = 'a'
+ 
+    // use java 8 only
+    
+    Map<Character,Long> freq = str.chars().mapToObj(c->(char) c)
+                                .collect(Collectors.groupingBy(Function.identity(),LinkedHashMap::new,Collectors.counting()));
+                                
+    freq.entrySet().stream().filter(x -> x.getValue()>1).peek(System.out::println).findFirst();                            
+	    
+	    
+	}
+}

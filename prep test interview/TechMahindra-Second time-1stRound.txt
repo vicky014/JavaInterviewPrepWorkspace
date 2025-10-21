@@ -1,0 +1,14 @@
+empList.stream().mapToObj(Employee::getId).sorted().collect(Collector.toList());
+
+service discovery
+apI gteway
+http return res[onseentity
+what happens to a server basically
+
+List<String> words = Arrays.asList("spring", "java", "boot");
+ 
+employee-service
+admin-service
+report-service
+ 
+ 

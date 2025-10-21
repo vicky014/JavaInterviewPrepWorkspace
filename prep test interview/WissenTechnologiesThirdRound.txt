@@ -1,0 +1,260 @@
+data structures 
+java concepts
+int array why cant we have null in it -> check on correct type of it.
+HashMap learn more on how does the hashmap know how key changes
+
+
+/******************************************************************************
+
+Given a sorted array arr[] of size N, the task is to remove the duplicate elements from the array.
+
+Examples: 
+
+Input: arr[] = {2, 2}
+Output: arr[] = {2,null}
+Explanation: All the elements are 2, So only keep one instance of 2.
+
+Input: arr[] = {1, 2, 2, 3, 4, 4 }
+Output: arr[] = {1, 2, 3, 4,null,null}
+
+*******************************************************************************/
+import java.util.*;
+import java.util.stream.*;
+public class RemoveDuplicatesFromSortedArray
+{
+	public static void main(String[] args) {
+		int arr[] = { 1, 2, 2, 3, 4, 4, 4, 5, 5 };
+        int n = arr.length;
+ 
+        // removeDuplicates() returns new size of array
+        n = removeDuplicates(arr, n);
+ 
+        // Print updated array
+        for (int i = 0; i < n; i++)
+            System.out.print(arr[i] + " ");
+	}
+	static int removeDuplicates(int arr[], int n){
+	    
+	    Set<Integer> res = new HashSet<>();
+	    
+	    for(int i=0;i<n;i++){
+	        res.add(arr[i]);
+	    }
+	    int index=0;
+	    for(Integer i : res){
+	        arr[index]=i;
+	        index++;
+	    }
+	    while(index<n){
+	        arr[index]=-1;
+	        index++;
+	    }
+	   
+	    return n;
+	    
+	}
+	
+
+}
+
+
+==============================================
+Question #1 
+
+ 
+
+class Student { 
+
+    Public final int id; 
+
+    public final String name; 
+
+  
+
+    public Student(String name, int id) { 
+
+        this.name = name;  
+
+        this.id = id; 
+
+    } 
+
+  
+
+    public int hashCode() { 
+
+        return this.id; 
+
+    } 
+
+  
+
+    public String toString() { 
+
+        return "Student: " + this.name + "@" + Integer.toHexString(hashCode()); 
+
+    } 
+
+  
+
+    public boolean equals(Object o) { 
+
+        if (o instanceof Student) { 
+
+           Student s = (Student) o; 
+
+           return s.id == this.id ? true : false; 
+
+        } 
+
+        return false; 
+
+    } 
+
+} 
+
+  
+
+public class UpdateHashSet { 
+
+  
+
+    public static void main(String[] args) { 
+
+    HashSet<Student> studentList = new HashSet<>(); 
+
+  
+
+    Student st1 = new Student("Nimit", 1); 
+
+    Student st2 = new Student("Rahul", 3); 
+
+    Student st3 = new Student("Nimit", 2); 
+
+    studentList.add(st1); 
+
+    studentList.add(st2); 
+
+    studentList.add(st3); 
+
+  
+
+    System.out.println(studentList.size()); //3 
+
+  
+
+    st1.id = 2; 
+
+    System.out.println(studentList.size()); //2 
+
+     
+
+    for (Student st : studentList) { 
+
+        System.out.println(st.id);  //2 3 
+
+    } 
+
+     
+
+   } 
+
+} 
+
+ 
+
+---------------------------------------------------------------------------------------------------- 
+
+Question #2 
+
+student_id, student_name, student_dob  
+
+1, Bob, 2020-01-05  
+
+2, Alice, 2020-01-31 
+
+ 
+
+Class Student{ 
+
+Int student_id; 
+
+String student_name; 
+
+Date student_dob; 
+
+ 
+
+ 
+
+} 
+
+ 
+
+Map<Integer,Student> stuMap = new HashMap<>(); 
+
+ 
+
+ 
+
+Use Case #1: 
+
+Input: Student ID 
+
+ 
+
+Student s = StuMap.get(student_id) 
+
+Systme.out.prinltn(“Name : ”+s.get) 
+
+Output: Name and DOB of that student 
+
+ 
+
+ 
+
+Use Case #2: 
+
+Print the Student details whenever required in the same order we read from the file 
+
+Map<Ineteger,Student> sameorderData =  new Linkedhashmap<>(); 
+
+SameorderData.entrySet().stream().forEach(System.out::println); 
+
+   
+
+ 
+
+ 
+
+Use Case #3: 
+
+Input: Start Date and End Date 
+
+Output: Students with DOB within the Range 
+
+SameorderData.entrySet().stream().filter(s -> s.getDate()> startDate && s.getDate()<endDate).toMap(); 
+
+ 
+
+SameOrderDate.entrySet().stream().sort((s1,s2)-> s1.getDate().compareto(s2.getDate())).takeUntil(x -> x.getDate<endDate || x.getDate >startDate).tomap(); 
+
+ 
+
+12234456 
+
+6372547292 =>2237.. 
+
+ 
+
+ 
+
+ 
+
+------------------------------------------------------------------------------------------------------- 
+
+Question #3 
+
+https://www.onlinegdb.com/fork/b8BWV6xPT 
+
+

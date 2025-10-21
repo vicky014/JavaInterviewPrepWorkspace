@@ -1,0 +1,9 @@
+react : 
+ MNC  : basic questions
+
+--> Accenture -> 60 % hike
+
+
+Accenture : -> apply -> basic ,life cycle hooks, virtual DOM how it works, lazy loading, how can I optimize code in angular,
+
+JavaScript -> learn from Akshay Saini -> youtube

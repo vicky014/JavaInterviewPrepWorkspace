@@ -1,0 +1,157 @@
+overloading :
+
+public int sum(int a,int b){
+
+ return a+b;
+}
+
+public int sum(int a,int b,int c){
+
+ return a+b+c;
+}
+
+public int sum(int a,double b){
+
+ return a+b;
+}
+
+
+Overrding :
+
+interface Calculator {
+
+public int calc(int a,int b);
+}
+
+class SumClass implements Calculator{
+
+@Override
+public int calc(int a,int b){
+
+	return a+b;
+}
+
+
+
+}
+
+class SumbClass implements Calculator{
+
+@Override
+public int calc(int a,int b){
+
+	return a-b;
+}
+
+
+
+}
+
+
+
+young ge -> eden,s0,s1
+
+old gen -> 
+
+metaspace 
+
+
+
+{
+
+const key = null;
+
+<input  [(ngModel)]="age" >
+
+<p>{{age}}</p>
+
+<par>
+ <child [tochild]="age"></child>
+</par>
+
+@Input
+tochild
+
+----------------
+chld
+
+var tochild;
+ 
+@Output
+txnSts : EventEmitter();
+
+
+//how to pass data to a third app component
+
+
+
+
+print a fibonnaci series
+
+
+0,1,2,3,5,8
+
+step1 : initialize an arraylist with 0,1,2
+step 3 : for(int i=3 ; arr[i]<=8;i++){|
+
+	arr[i] = arr[i-1]+arr[i-2];
+
+}
+
+
+
+
+
+var age : number = 19
+
+
+{
+	  let index=0;
+}
+
+in
+
+
+
+
+
+}
+
+
+
+
+
+
+class Employee {
+
+	id :number;
+	name : text;
+	phoneNumber : number;
+	add :Address;
+
+//add a new key in it
+}
+
+Array of Company 
+
+for(Company c : companyarr){
+
+ 	c.getEmployee(
+}
+
+
+
+
+angular basics ts/js
+subjects behaviours
+observable
+subscription
+position
+
+
+
+
+
+
+
+

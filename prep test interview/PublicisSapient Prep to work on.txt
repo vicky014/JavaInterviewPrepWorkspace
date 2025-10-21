@@ -1,0 +1,31 @@
+logic based questions for exception handling  java 8 , lamda exp streams fi,collectoras,bipredicate,
+language fundamentals spring 45 solid basics, inheritance, immutability, solid design patterns, cloning diff and deep and shallow cloning, collections and sorting hashmap oir hashset, fail fast and fail safe
+
+design pattern singleton behaviral and creatonal and other design patterns
+multithreading concepts, executor framework, calliber, synchronized logs, threadlocal
+
+messaging queue -> kafka
+databases-> pstgresql -> learn queries
+garbage collection -> logs, jvm conf, profiler, architecture artifacts, application layering, nfr-> fdata addressed or data motion or data in use
+prediction supptort-> bug fig or server side trouble shotting
+basic of unit testing enpoint testing and mocking
+build and automation tools-> Jenkins, kubreneetes, terraform
+monitoring tools-> ELK, Grafana, driectories,
+
+
+cloud based monitoring
+rest princicples -> oas consumer and specification and error handling a filteratiinon and request and response handling
+spring boot and spring cloud, spring security
+server to server interaction -> local transaction -> orchatration aggregation
+saga pattern
+caching-> eleastic serach and redis
+glance of feeqrs for caching 6:32
+graphql
+cloud platform EXP-> Azure/aws/gcp -> app services and containers deployment and through clouds
+api securoity -> basic auth principles and cient , jwt sprin 
+spring security
+api gateway -> CONN, AWS GW, mulesoft, Zuul
+rat lkiimits, ip address, bifurcation
+explain one api gateway that I have oimplemented.
+
+

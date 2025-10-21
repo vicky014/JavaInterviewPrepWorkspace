@@ -1,0 +1,23 @@
+Find First Non-Repeated Character in a String using Java 8 write program
+
+String input = "swiss";
+.
+
+input.chars().mapToObj(c ->(char) c).collect(Collectors.groupingBy(Function.identity,collectors.counting())).entrySet().stream().filter(x -> x.getValue() == 1).findFirst();
+
+s,3
+w,1,
+i,1
+
+userstate
+admin
+context 
+redax
+
+A @Input userRole
+		<B [userRole]=></B>
+	B	
+		C
+
+
+in depth on topics 

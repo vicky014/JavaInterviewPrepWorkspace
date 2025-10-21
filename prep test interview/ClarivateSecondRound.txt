@@ -1,0 +1,59 @@
+
+@Pipe{
+pure:true/false
+}
+class validateInput{
+
+
+}
+
+
+<input  placeholder>
+<p>{{name | validateInput}}</p>
+
+
+
+@Directive{
+}
+class
+
+
+
+Write a function which will take a list of string as an input and return a list which is sorted in the decreasing order of the length of the provided stings.
+sample input:  ["test", "Test40", "tes", "test98765", "test234"]
+sample output: ["test98765", "test234", "Test40", "test", "tes"]
+
+
+List<String> output = input.stream().sorted(Comparator.comparing(String::length).reversed()).toList();
+
+
+List<String> items = new COpyIbnArrayList
+
+Arrays.asList("abc","cat","test","tiger");
+for(String item : items){
+	if(item.equals("test")){
+		items.remove(item);
+	}
+}
+
+
+
+Amazon Marketplace:
+
+
+Payment Service --> credit/deboit/manual entry
+CardService -> card details ->
+offerPromotionLoyaltyService ->
+cartService
+ProductsService-> fetchproductsCategory("electronics"), addProducts(), deleteproducts, 
+RecieptService
+OrderTracking
+NotificationServuce
+feedbackservice
+
+Apigateway
+
+
+
+
+

@@ -1,0 +1,40 @@
+productService ==> all the products 
+ui service => all item will bekisted payment(btn) -> request tcnxtype
+denomationService =>
+paymentservice 
+
+
+
+
+=================================
+
+card
+DeviceService (ret)
+cardService ->
+paymentservice -> uiService
+ui -. loyaltyService
+
+txn1, l1
+ui -> paymensetservice-> amt and cardType
+
+paymentservice --(credit,debit,...) -> paymnetrequest
+-> paymnetGateay service ->
+paymentSservice(offline scanrio) ->Uiservice
+UiService -> declined/patrtiallyapproved -> splittxn
+txn1, l2 
+ui -> paymensetservice-> amt and cardType
+
+paymentservice --(credit,debit,...) -> paymnetrequest
+-> paymnetGateay service ->
+paymentSservice(offline scanrio) ->Uiservice
+
+uiService-> receiptService (TxnLog)
+
+reciptService
+
+
+primary and qualifier
+Spring boot Java
+Put and Patch
+
+AWS,docker

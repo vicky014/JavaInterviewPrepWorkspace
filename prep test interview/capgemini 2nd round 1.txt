@@ -1,0 +1,18 @@
+have a emplist I need employee details of specific name;
+
+
+empList.stream().filter(x -> x.getName().equals("Vikram")).collect(Collectors.toList());
+
+
+
+public void add(int a, long b) {
+
+	syso (a+b);
+}
+
+public void add(long a, int b) {
+
+	syso (a+b);
+}
+
+5l,5,

@@ -1,0 +1,65 @@
+
+
+@FuntionalInterface
+interface Calculation {
+
+	
+	abstract static int calc(int a,int b);
+
+}
+
+class Addition {
+
+void sum(){
+int sum = Calculation.calc((a,b) -> a+b);
+}
+
+
+
+int sub = Calculation.calc((a,b) -> a-b);
+
+ES  e = executor.fixetp(3);
+Future<String> f1 = e.submit(new NEWTask("Hi"));
+Future<String> f2 = e.submit(new NEWTask("Hello"));
+
+
+f1.get();//block
+f2.get()
+
+
+
+
+
+Cs s = new ECS(e);
+
+s.submit(new NEWTask("Hi"));
+s.submit(new NEWTask("Hello"));
+
+s.invokeAny();
+s.get(); 
+
+
+have astring s= VikramGurubelli 
+
+char c[] = s.chars().mapToObj(c ->(char) c).toCharArray();
+
+syso(c[s.length/2]);
+ 
+
+
+
+Map<Character,Long> freq = s.chars().mapToObj(c ->(char) c).map(Character::toLowerCase).collect(Collectors.groupingBy(Function.identity,Treeset::new,collectors.counting()));
+
+Map<Character,Boolean> abcList = new Hashmap<>();
+for(Character i = a ; i<=z; i++) {
+	
+	
+	abclist.put(i,freq.containsKey(i));
+}
+
+
+
+
+
+	
+}

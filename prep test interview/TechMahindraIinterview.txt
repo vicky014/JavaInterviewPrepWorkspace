@@ -1,0 +1,29 @@
+second highest salarry
+List <Employees>  empList = eList.stream().sorted(Comparator.comparing(EMployee::getSalary)).reversed()
+.skip(1)
+.findFirst()
+
+int hash
+
+Key k
+value v
+Node next 
+
+map.put(1,"Vik")
+
+index = hashcode(key) & (n-1) -> 16
+
+2
+
+1 ->"vik"
+2 -> "raj" -> "VIk"
+
+
+circuit breaker
+springboot application
+streams
+microservice design pattern
+spring boot
+@controller advice
+
+

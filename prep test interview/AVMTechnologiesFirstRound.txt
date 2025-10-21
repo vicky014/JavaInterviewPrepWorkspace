@@ -1,0 +1,53 @@
+
+// class Solution {
+//   public static void main(String[] args) {
+//       for(int i : getData()){
+//           System.out.println(i);
+//       }
+//     
+//   }
+// static int[]  getData(){
+
+//       List<Integer> list = Arrays.asList(1, 2, 5, 4, 9);
+
+//     Map<Integer,Integer> tmap = new HashMap<>();
+//         int target = 14;
+//        for(int i = 0 ; i<list.size() ; i++) {
+//            int tmp = target-list.get(i);
+//            if(tmap.containsKey(tmp)){
+//                return new int[] {list.get(i),tmap.get(tmp)};
+//            }
+//            tmap.put(i,list.get(i)); 
+//        } 
+//     return new int []{};
+// }
+// }
+// SELECT id,name, RANK() OVER (PARTITION BY salary ) AS rn  FROM from Employee where id= manager_id 
+
+.ts  
+
+input[] : FormsModule() {
+
+    name : name,Validations.required()
+    email : string,Validation.required(regExp("a-zA-Z@."))
+    password : string,Validation.required(regExp("a-zA-Z"))//
+}
+
+
+.html
+
+
+<div #formModule >
+    <input  #name >
+    
+</div>
+
+
+list :Observable<String>();
+
+list.subscribe(x => {
+
+    console.log(x);
+
+})
+

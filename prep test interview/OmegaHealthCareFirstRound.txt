@@ -1,0 +1,53 @@
+InputTable
+RegisterNo	Name	SubjectName	Marks
+100	Kavin	Subject1	25
+100	Kavin	Subject2	25
+100	Kavin	Subject3	25
+100	Kavin	Subject4	50
+100	Kavin	Subject5	50
+ 	 	 	 
+Write sql to get the below result with below requirements
+1. List all the students information as like below table
+2. if student get less than 35 in any of the subject,it should be consider as failed count
+OutputTable
+RegisterNo	Name	No.of Failures	Total marks
+100	Kavin	3	175
+ 	 	 	 
+
+Select RegisterNo , Name, COunt( Marks < 35) As No.Of Failures , SUM(Marks) as Total Marks From students Group By RegisterNo; 
+ 	 	 	 
+
+
+class Section{
+	@Id
+	 int sectioID
+	
+	List<Student> studentlist; 
+}
+
+
+class Student implements Serializable{
+
+	@Id
+	int studentId
+	
+	@Column
+	String username
+
+	@Column
+	@Transactional
+	String password;
+}
+
+
+
+@Query(select e.name, )
+
+
+
+
+
+
+
+
+

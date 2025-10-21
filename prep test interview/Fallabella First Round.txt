@@ -1,0 +1,62 @@
+package com.practise.test;
+
+import java.util.Arrays;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Map.Entry;
+import java.util.Optional;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+public class Testt19 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		List<Integer> l = Arrays.asList(12,23,12,41,35,62,90,17,23);
+
+//		l.stream().filter(x -> x%2 == 0).forEach(System.out::println); //even
+//		System.out.println("--------");
+//		l.stream().filter(x -> x%2 != 0).forEach(System.out::println); //odd
+//		System.out.println("--------");
+//		l.stream().filter(x -> String.valueOf(x).startsWith("1")).forEach(System.out::println);
+//		
+		Map<Integer,Long> freq = l.stream().collect(Collectors.groupingBy(Function.identity(),LinkedHashMap::new,Collectors.counting()));
+		System.out.println("--------");
+		freq.entrySet().stream().filter(x -> x.getValue()>1).forEach(System.out::println);
+		
+		Integer i = l.stream().max((a,b) -> a-b).orElse(0);
+		System.out.println("Highest : "+i);
+		
+		String s = "Java Spring Boot";
+		Map<Character,Long> freqString = s.chars().mapToObj(c -> (char) c)
+				.collect(Collectors.groupingBy(Function.identity(),LinkedHashMap::new,Collectors.counting()));
+		
+		System.out.println("********");
+		 freqString.entrySet().stream().filter(x -> x.getValue() == 1).findFirst().stream().forEach(System.out::println);
+
+		//ratelimiter
+		 
+		 //one to one chat system design
+		 
+//		 UserService   -> 
+//		 MesseageService ->
+//		 LoginService ->
+//		 offlineChatService ->
+//		 
+//		 Kafka
+		 
+		 
+		 //checkout service
+//		 product descriotion page -> add to cart to order confirmation 
+//		 load balancing
+//		 kafka slow
+		 
+//		 debugging skills, instant solutions for failure cases, no. of request might be high and scalability 
+//		 performance tuning
+//		 
+		 
+		
+	}
+
+}

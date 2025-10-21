@@ -1,0 +1,20 @@
+
+
+List<String> list = new ArrayList<>();
+
+list.add("A");
+list.add("B");
+list.add("C");
+list.add("c");
+
+/Stream
+
+list.stream().foreach(x -> System.out.println(x));
+
+ list.stream().sorted().collect(Collectors.tolist());
+
+list.stream().filter(x -> x%2==0).collect(Col);
+
+
+
+r

@@ -1,0 +1,5 @@
+java 8 features
+rest full application
+sql queries
+
+second highest score of a student in a particular subject

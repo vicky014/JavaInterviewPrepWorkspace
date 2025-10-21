@@ -1,0 +1,13 @@
+Angular Expression
+mvvm
+decorator
+component decorator
+difference in angular and js
+12 things to know before development
+Two-way data binding
+Components and Lifecycle Hooks
+Directives
+
+how to call external property from my application without rest call (@propertySource)
+learn about @postconstruct and @configuration in detail with a  project
+difference in ng-template, ng-container, ng-content  ?

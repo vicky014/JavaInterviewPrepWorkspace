@@ -1,0 +1,123 @@
+You are given an array of stock prices, where each element represents the price of a stock at a specific point in time. The prices are ordered by time, meaning the first element is the earliest price, and the last element is the most recent price. Your task is to determine the maximum possible loss that could occur by buying at a higher price at an earlier time and selling at a lower price at a later time. Specifically, you need to identify the worst trade where you buy at the highest price first and then sell at the lowest price later. Problem Requirements: Find the maximum loss you could incur by making the worst possible trade in the given array of prices. 
+Example: Input: int[] prices = {100, 180, 260, 310, 40, 535, 695, 30}; Output: Maximum possible loss: -665 
+Explanation: The maximum loss occurs when you buy at the highest price (695) and sell at the lowest price (30). The loss would be: 30 - 695 = -665. Thus, the worst possible trade results in a loss of -665.
+
+
+Can palindrome be formed? Given a string, check if palindrome can be formed by rearranging its characters. Ex1. string: bangalore ans : false          Ex2. string: abdybayd ans : true because string can be rearranged as abdyydba
+
+
+
+class final Employee {
+
+
+	int final id;
+	String final name;
+
+@Hashcode
+@equals
+
+}
+
+
+
+Map<Employee,String> empMap = new HashMap()<>;
+
+Employee e1 = new Employee(1,"abc");
+Employee e2 = new Employee(2,"bcd");
+
+empMap.put(e1,"10");
+empMap.put(e1,"20");
+empMap.put(e2,"10");
+
+
+
+
+/******************************************************************************
+Can palindrome be formed?
+Given a string, check if palindrome can be formed by rearranging its characters.
+
+Ex1. string: bangalore ans : false
+        
+Ex2. string: abdybayd ans : true because string can be rearranged as abdyydba
+
+Expected time complexity - O(n) 
+		 Space complexity - O(n)
+
+*******************************************************************************/
+import java.util.*;
+import java.util.stream.*;
+import java.util.function.Function;
+
+public class Main
+{
+    
+    // Can palindrome be formed? Given a string, 
+    // check if palindrome can be formed by rearranging its characters. Ex1. string: bangalore ans : false 
+    // Ex2. string: abdybayd ans : true because string can be rearranged as abdyydba
+    
+    
+//     You are given an array of stock prices, where each element represents the price 
+// of a stock at a specific point in time. The prices are ordered by time, meaning the first
+// element is the earliest price, and the last element is the most recent price. 
+// Your task is to determine the maximum possible loss that could occur by buying at a higher
+// price at an earlier time and selling at a lower price at a later time. Specifically, 
+// you need to identify the worst trade where you buy at the highest price first and then
+// sell at the lowest price later. Problem Requirements: Find the maximum loss 
+// you could incur by making the worst possible trade in the given array of prices. 
+
+
+// Example: Input: int[] prices = {100, 180, 260, 310, 40, 535, 695, 30}; Output: Maximum possible loss: -665 
+// Explanation: The maximum loss occurs when you buy at the highest price (695) 
+// and sell at the lowest price (30). The loss would be: 30 - 695 = -665. 
+// Thus, the worst possible trade results in a loss of -665.
+    
+	public static void main(String[] args) {
+	    String str = "abbcc";
+	    //Expected answer is : true
+	    
+	   int[] prices ={100, 180, 260, 310, 40, 535, 695, 30};
+	    findWorstTrade(prices);
+	    
+// 	    boolean isPalindromePossible = checkPalindromePossibility(str);
+// 		System.out.println("Is palindrome possible ? : " + isPalindromePossible);
+	}
+	
+	
+	static int findWorstTrade(int [] prices){
+	    
+	    
+	   Map<Integer,Integer> indexes = new HashMap<>();
+	    
+	    for(int i=0 ;i<prices.length;i++){
+	        indexes.put(i,prices[i]);  //1-100.2-
+	    }
+	    
+	    
+	     indexes.entrySet().stream().forEach(System.out::println);
+	     System.out.println("----");
+	   List<Integer>res = indexes.entrySet().stream().sorted(Map.Entry.<Integer,Integer>comparingByValue().reversed()).map(Map.Entry::getKey).toList();
+	  
+	   int min=  res.stream().filter(x -> x >res.get(0)).min((a,b)->b-a);
+	  
+	  res2.stream().forEach(System.out::println);
+	    return 0;
+	}
+	
+	
+	
+	static boolean checkPalindromePossibility(String str){
+	    
+	    Map<Character,Long> freq = str.chars()
+	                            .mapToObj(c -> (char) c)
+	                            .collect(Collectors.groupingBy(Function.identity(),Collectors.counting())); //a-2,b-2,c-1
+	                           
+	  
+	   Long count = freq.entrySet().stream().filter(x -> x.getValue() == 2).count();                         
+	   System.out.println(count);
+	  
+	  if(count == freq.size() || count == freq.size()-1)
+	    return true;
+	  else
+	    return false;
+	}
+}

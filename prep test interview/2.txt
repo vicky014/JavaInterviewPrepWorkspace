@@ -1,0 +1,9 @@
+
+second highest score of a student in a particular subject
+
+SELECT stu.score from Student stu WHERE stu.subject="MATHS"
+
+
+task 1 -> 1 week requirement -> 
+task 2 -> 
+

@@ -1,0 +1,132 @@
+public int calc(int a, int b){ return a+b;}
+public double calc(int a, int b){ return a+b+c;}
+
+
+interface CalcInt{
+	
+	public int calc(int a,int b);
+}
+
+class CalcClass {
+
+	final calculator()
+
+	calc((a,b) -> a+b)
+}
+
+
+System.out.println(); 
+
+
+class Factory implements Cloneable {
+	
+
+}
+
+
+
+class AddClass extends CalcClass implements CalcInt{
+	
+	@Override
+	public int calculator(int a, int b){
+		return a+b;
+	}
+@ExceptionHander()
+	public static void main(String args[]){
+		
+		MultiplyClass m = new MultiplyClass();
+
+try{
+		CalcClass c = new AddClass();
+		super.calculator();
+} catch(Exception e){
+
+	
+} catch(Number w){
+}
+finally(){
+
+}
+
+
+		System.out.println(m.calc(1,2));
+	}
+}
+
+class MultiplyClass implements CalcInt{
+	
+	@Override
+	public int calc(int a, int b){
+		return a*b;
+	}
+
+}
+
+
+
+
+
+
+
+[1,3,0,2,0,4,0]
+[1,3,2,4,0,0,0]
+
+
+int [] arr= {1,3,0,2,0,4,0};
+
+int index = 0;
+for(int i =0 ; i< arr.length ;i ++){ //2
+
+	if(arr[i] == 0) {  //
+		int tmp = arr[i];
+		arr[i] = arr[i+1]; 
+		arr[i+1] = arr[i];
+		//0 = 2; 1,3,2,0,0,4,0
+		index=i;	
+	}
+
+}
+
+while(index<arr.length){
+	
+	arr[index]=0;
+	index++;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+SCHOOL
+
+
+tables -> student, class, teacher, Event, Subjects
+
+student -> id, name, address, parentcontact number, Subjects
+class -> id, classname, section, no fo students, 
+subjects -> id, name, score, teacherid
+teacher -> id, name, addess, contact, specialization, class, nofoStudent,no_of_subject
+
+
+
+SELECT teacher_id, teacher_name FROM teacher ORDER BY no_of_subject DESC LIMIT 1 OFFSET 1; 
+
+
+SELECT teacher_id, teacher_name FROM teacher INNER JOIN subjects 
+
+
+
+
+
+
+
+
+

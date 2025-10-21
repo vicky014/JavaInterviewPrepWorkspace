@@ -1,0 +1,26 @@
+orcopod
+morgan stanley
+
+l1 coding->l2-> virtual discussion-> l3 -> f2f : 
+
+
+shelly lti-20
+
+
+
+
+ Tata Consultancy Services
+ • I worked on parsing and unparsing data to ensure smooth communication with 
+devices and to decode responses from the payment gateway.
+ • I collaborated with cross-functional teams to optimize back-end processes, which 
+helped reduce API response times by 20%.
+ • I focused on enhancing code quality and implemented best practices, leading to a 
+35% decrease in bugs over six months.
+
+ Capgemini
+• Built and improved web applications using Angular and Java, making them faster 
+and easier to use.
+• Designed and implemented new features that increased user engagement by 20%.
+• Worked with teams to optimize back-end processes, reducing API response times 
+by 15%.
+• Improved code quality, which helped reduce bugs by 30% in six months.

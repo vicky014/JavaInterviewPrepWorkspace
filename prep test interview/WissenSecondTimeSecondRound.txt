@@ -1,0 +1,183 @@
+class MultiThreadHandle {
+    public synchronized void test1() {
+        System.out.println("Inside Test1 Method");
+        while (true) {
+            try {
+                Thread.sleep(Long.MAX_VALUE);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+    public static synchronized void test2() {
+        System.out.println("Inside Test2 Method");
+        while (true) {
+            try {
+                Thread.sleep(Long.MAX_VALUE);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+}
+
+public class ThreadTest {
+    public static void main(String args[]) {
+        MultiThreadHandle obj =  new MultiThreadHandle();
+        ExecutorService executor = Executors.newFixedThreadPool(10);
+
+        Runnable runnableTask1 = () -> { obj.test1(); };
+        Runnable runnableTask2 = () -> { obj.test2(); };
+
+        executor.execute(runnableTask1);
+        executor.execute(runnableTask2);
+        
+        // Inside Test1 Method
+        // Inside Test2 Method
+        
+         lock= new Lock();
+         
+         lock.unlock();
+         
+         
+        
+    }
+} 
+
+
+
+----------------------------------------------------
+
+Find Out the Correct Output
+
+Code:
+class Parent {
+
+    Parent (){
+        this("Constructor");
+        System.out.println("Parent class Default Constructor");
+    }
+
+    Parent (String s){
+        System.out.println("Parent Class Param  "+s);
+    }
+}
+
+public class Child extends Parent {
+
+    Child (){
+        super("Constructor");
+        System.out.println("Child Class Default Constructor");
+    }
+
+    Child (String s){
+        System.out.println("Child Class Param Constructor "+s);
+    }
+
+    public static void main(String[] args) {
+        Child obj = new Child();
+        
+        // Parent Class Param  Constructor
+        // Child Class Default Constructor
+    }
+
+} 
+
+
+----------------------------------------------
+
+
+Find Out the Correct Output for the below code snippet, and explain the reason and for the output.
+
+Code:
+import java.util.Set;
+import java.util.TreeSet;
+
+public class Sample {
+    public static void main(String[] args) {
+        Set<String> treeSet = new TreeSet<>();
+        treeSet.add("Indian");
+        treeSet.add("Premier");
+        treeSet.add("League");
+        treeSet.add("Premier");
+        treeSet.add("IndianPremierLeague");
+        for (String temp : treeSet)
+            System.out.println(temp + " ");
+            
+            
+        //   Indian
+        //   IndianPremierLeague
+        //   League
+        //   Premier
+    }
+} 
+
+
+
+------------------------------------------------
+
+
+Find the Employee Id and Name of the managers who have minimum 3 employees directly reporting to them.
+
+Table Name : Employee
+EmpID	EmpName		Age	JobTitle		Salary	ManagerID
+1	Allen Jack		50	Manager			4000	11
+2	Joe Wang		27	Analyst			200		1
+3	Henry Ted		26	Senior Analyst	400		1
+4	Sam Aston		22	Analyst			200		1
+5	Mike George		21	Analyst			260		3
+6	Molly Sam		23	Analyst			280		8
+7	Nicky Bell		28	Analyst			280		8
+8	John Ford		21	Senior Analyst	300		1
+9	Monika William	31	Analyst			200		3
+10	Jennifer Dion	29	Analyst			200		3
+11	Sam William		53	Senior Manager	6000	null	
+
+Expected Output:
+EmpID	EmpName
+1	 	Allen Jack	
+3		Henry Ted 
+
+
+select e.EmpId, e.EmpName, From Employee e SELF JOIN On Employee m Where (Select Count(*) Where e.EmpId=m.ManagerId) > 3;
+
+
+--------------------------------------------------------------------------
+
+
+/******************************************************************************
+Can palindrome be formed?
+Given a string, check if palindrome can be formed by rearranging its characters.
+
+Ex1. string: bangalore ans : false
+        
+Ex2. string: abdybayd ans : true because string can be rearranged as abdyydba
+
+Expected time complexity - O(n) 
+		 Space complexity - O(n)
+
+*******************************************************************************/
+import java.util.*;
+import java.util.stream.*;
+import java.util.function.*;
+
+public class Main
+{
+	public static void main(String[] args) {
+	    String str = "abdybaydz";
+	    //Expected answer is : true
+	    
+	    boolean isPalindromePossible = checkPalindromePossibility(str);
+		System.out.println("Is palindrome possible ? : " + isPalindromePossible);
+	}
+	
+	static boolean checkPalindromePossibility(String str){
+	    
+	    Map<Character,Long> freq = str.chars().mapToObj(c ->(char) c)
+	                                .collect(Collectors.groupingBy(Function.identity(),Collectors.counting()));
+	                                
+	                                
+	    long count = freq.entrySet().stream().filter(x -> x.getValue()%2 !=0).count();                             
+	    return count <= 1;
+	}
+}

@@ -1,0 +1,11 @@
+string with value "java" looking for the first non repeating character using stream
+
+String input  = "Java";
+j,1a,2
+Map<Character,long> freq = input.chars()
+		.mapToObj(c -> (char) c)
+		.map(x- > (Function.identity,Linkedmap::new,Collection.counting()))
+		.collect(Collectors.toMap());
+
+String res = freq.EntrySet().stream().filter(x -> x.getValue()==1).findFirst();
+

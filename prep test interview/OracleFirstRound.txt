@@ -1,0 +1,28 @@
+
+providedIn :'root'
+class restIntercepter implements HTTPInterceptor{
+
+
+intercept(HttpEvent  event){
+
+	event.subscribe(x => {
+
+
+	}.error( x => {
+
+	//call toaster service
+		}))
+
+
+}
+
+
+}
+
+wap having alphabets having capital and lower case and find all uppercase in it and print it out.
+
+List<Character> list = Arrays.asList('A','a','B','c','d','E');
+
+list.stream().filter(Character::isUpperCase).distinct().forEach(System.out::println);
+
+AOP,Spring interceptor and angular interceptors, problems while using JPA. Jakarta EE, and Hibernate.

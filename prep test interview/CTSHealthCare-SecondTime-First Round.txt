@@ -1,0 +1,48 @@
+
+
+@FunctionalInterface
+interface CalcInterface{
+
+  void calc(int a);
+}
+
+class Caluclator {
+	
+  CalcInterface c = ((a ) -> System.out.println("This is :"+a));
+  
+  c.calc(1);
+  
+  
+  List<Interger> list = Arrays.asList(1,3,2,4,5);
+  
+  double res = calcAvg(list);
+  
+  
+  public double calcAvg(list){
+  
+	if(Optional.ofNullable(list)) return 0;
+	
+	
+	double avg = list.stream().reduce((0,(avg,i)) -> avg+i) / list.length();
+  }
+//differennt types of routing in angular 
+  
+  
+  fourth largest salary from a table
+	
+	
+	Select * from Employee OrderBy salary DESC limit 1 offset 4;
+  
+  
+  <app-home  [username]="username"></app-home> 
+	
+	
+	@Input username :string;
+	
+  	
+  
+}
+
+
+
+

@@ -1,0 +1,62 @@
+
+
+public class PaymentRequestBuilder {
+
+
+
+
+	public PaymentRequest getPaymentRequest(String cardType,PaymentRequest tmPayrequest){
+
+	
+	switch(cardType) {
+		
+	case "credit" : return new PaymenmtRequest.builder().id(tmpPayReuest.getId()).amount(tmpPayReuest.getAmount()).build();
+
+	case "abc" : return new PaymenmtRequest.builder().id(tmpPayReuest.getId()).amount(tmpPayReuest.getAmount()).itemsList(tmpPayReuest.getItemsList()).build();
+
+
+
+	}
+	
+
+
+	}
+
+
+
+}
+
+
+List of orders in hand it has orderid order amoutand citywheretoDeliver using jva streams the  total amount for each city
+A 1  
+A 2
+B
+C
+
+Set<String> cityList =;
+for(Order o : orderList){
+	cityList.add(o.getCity());
+
+}
+
+Map<String,Integer> res = new Hashmap<>();
+for(String o : cityList){
+	int Sum = orderList.stream().filter(x ->x.getCity.equalsIgnoreCase(o.getCity)).reduce((0,(sum,i)) -> sum+i.getAmount() );
+
+	res.put(o.getCity,Sum);
+	sum = 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

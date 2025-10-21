@@ -1,0 +1,22 @@
+int nums1[] = {1,2,3,4,5};
+int nums2[] = {1,2,3,4,5};
+
+
+
+
+List<Integer> res = new ArrayList<>();
+Arrays.asList(nums1).stream.boxed().forEach(i -> res.add(i));
+Arrays.asList(nums2).stream.boxed().forEach(i -> res.add(i));
+
+//concatenation in streams;
+
+java 8 features
+stream api
+
+
+
+Arrays.asList(nums1).stream.boxed().toList();
+res.addAll(Arrays.asList(nums2).stream.boxed().toList());
+
+
+
